@@ -88,3 +88,5 @@ app/api/main.py   ui/streamlit_app.py   data/   tests/
   retrieval pre-filter and only LLM-score the top N.
 - To use Qdrant, re-implement the public methods of `CandidateStore` (`add_resume`, `hybrid_search`,
   `candidate_chunks`, `delete_candidate`).
+
+# The Screenshots are available in data folder.
