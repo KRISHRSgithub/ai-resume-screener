@@ -1,0 +1,14 @@
+Diego Alvarez
+diego.alvarez@example.com | +34 600 123 456
+
+EXPERIENCE
+Data Analyst, RetailMax                                         Feb 2019 - Present
+- Built dashboards in Tableau and Power BI and automated reports with Python and SQL
+- Ran A/B tests and statistical analyses on pricing experiments
+- Trained gradient boosting models with scikit-learn for demand forecasting
+
+SKILLS
+SQL, Python, pandas, scikit-learn, Tableau, Power BI, Statistics
+
+EDUCATION
+B.A. Economics, Universidad de Barcelona, 2018

@@ -1,0 +1,14 @@
+Marcus Lee
+marcus.lee@example.com | (415) 555-0199 | github.com/marcuslee
+
+EXPERIENCE
+Staff Platform Engineer, CloudSpan                              Jan 2016 - Present
+- Run 300-node Kubernetes clusters with Terraform and Docker across AWS and GCP
+- Built CI/CD with GitHub Actions and Prometheus observability for 40 microservices
+- Supported the ML team by deploying their model endpoints; wrote Python tooling for GPU scheduling
+
+SKILLS
+Kubernetes, Docker, Terraform, AWS, GCP, Python, Go, Linux, Prometheus
+
+EDUCATION
+B.Sc Computer Engineering, University of Waterloo, 2015

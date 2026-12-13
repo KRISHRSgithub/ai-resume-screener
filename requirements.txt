@@ -1,0 +1,23 @@
+# Core
+fastapi>=0.110
+uvicorn[standard]>=0.29
+python-multipart>=0.0.9
+pydantic>=2.6
+python-dotenv>=1.0
+# Parsing
+pypdf>=4.0
+python-docx>=1.1
+# Retrieval
+chromadb>=0.5
+rank-bm25>=0.2.2
+# LangChain (LLM + embeddings). Install only the provider you use.
+langchain-core>=0.2
+langchain-ollama>=0.1
+# langchain-openai>=0.1
+# langchain-anthropic>=0.1
+# UI
+streamlit>=1.35
+pandas>=2.0
+requests>=2.31
+# Dev
+pytest>=8.0

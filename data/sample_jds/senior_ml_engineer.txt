@@ -1,0 +1,21 @@
+Senior ML Engineer - LLM Infrastructure
+
+About the role
+We build retrieval-augmented generation products used by enterprise customers. You will own the training and serving stack behind them.
+
+Responsibilities:
+- Lead distributed training pipelines for large language models across multi-GPU clusters
+- Design and operate vector database and semantic search infrastructure
+- Deploy and monitor model services on Kubernetes
+- Partner with product teams to ship RAG features to production
+
+Requirements:
+- 4+ years of professional experience in machine learning engineering
+- Strong Python and PyTorch
+- Hands-on experience with FAISS or another vector database
+- Distributed training experience
+- Kubernetes and Docker in production
+
+Nice to have:
+- Ray, MLflow, Triton Inference Server
+- AWS or GCP

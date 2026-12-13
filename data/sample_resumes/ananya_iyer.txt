@@ -1,0 +1,27 @@
+Ananya Iyer
+ananya.iyer@example.com | +91 98765 43210 | linkedin.com/in/ananya-iyer
+Gender: Female | Date of Birth: 04/02/1994
+
+SUMMARY
+Machine learning engineer focused on large-scale training and retrieval systems.
+
+EXPERIENCE
+Senior ML Engineer, Nimbus AI                                  Mar 2021 - Present
+- Led distributed training pipelines (PyTorch DDP and DeepSpeed) for 7B-parameter LLMs on 64 GPUs, cutting training cost by 35%
+- Built a FAISS and Qdrant based semantic search service handling 2k queries per second for a RAG product
+- Deployed model services on Kubernetes with Docker; added Prometheus and Grafana monitoring
+- Mentored 4 engineers and ran Ray Train experiments tracked in MLflow
+
+ML Engineer, DataForge                                         Jun 2018 - Feb 2021
+- Developed NLP classification models in Python and TensorFlow
+- Moved batch inference to AWS SageMaker, reducing latency by 40%
+
+PROJECTS
+Open-source RAG evaluation toolkit
+- Created a Python library for measuring retrieval quality with FAISS indexes and BM25 baselines
+
+SKILLS
+Python, PyTorch, TensorFlow, FAISS, Qdrant, Kubernetes, Docker, Ray, MLflow, AWS, DeepSpeed
+
+EDUCATION
+M.Tech Computer Science, IIT Madras, 2018

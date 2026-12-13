@@ -1,0 +1,20 @@
+Priya Menon
+priya.menon@example.com | +91 91234 56780
+
+EXPERIENCE
+Machine Learning Intern, Sparkline                              Jun 2024 - Dec 2024
+- Fine-tuned a BERT classifier with PyTorch and Hugging Face for support-ticket triage
+- Wrote data pipelines in Python and pandas
+
+PROJECTS
+Semantic Paper Search
+- Built a vector search app using FAISS and sentence embeddings; deployed with Docker and FastAPI
+
+Distributed Training Study
+- Compared single-GPU and multi-GPU PyTorch training on a university cluster
+
+SKILLS
+Python, PyTorch, FAISS, Docker, FastAPI, pandas, Git
+
+EDUCATION
+B.Tech Computer Science, Amity University, 2025
